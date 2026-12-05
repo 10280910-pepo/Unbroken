@@ -151,6 +151,49 @@
                    placeholder="ID de Free Fire" required>
 
             <button type="submit">ENVIAR SOLICITUD</button>
+            <script>
+document.getElementById("joinForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const formulario = this;
+    const boton = formulario.querySelector('button[type="submit"]');
+
+    const datos = {
+        nickname: formulario.querySelector('[name="nickname"]').value.trim(),
+        playerId: formulario.querySelector('[name="playerId"]').value.trim()
+    };
+
+    boton.disabled = true;
+    boton.textContent = "ENVIANDO...";
+
+    try {
+        const respuesta = await fetch("/api/contact", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(datos)
+        });
+
+        const resultado = await respuesta.json();
+
+        if (!respuesta.ok) {
+            throw new Error(resultado.message || "Error al enviar");
+        }
+
+        alert("¡SOLICITUD ENVIADA! UNBROKEN RECIBIÓ TUS DATOS.");
+        formulario.reset();
+
+    } catch (error) {
+        alert("No se pudo enviar la solicitud. Intenta nuevamente.");
+        console.error(error);
+
+    } finally {
+        boton.disabled = false;
+        boton.textContent = "ENVIAR SOLICITUD";
+    }
+});
+</script>
         </form>
     </section>
 
