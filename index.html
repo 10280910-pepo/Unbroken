@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNBROKEN | Free Fire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<div class="reproductor">
+    <h3>UNBROKEN MUSIC</h3>
+
+    <audio id="musica" src="./MUSICCA/MUSICA.mp3" loop></audio>
+
+    <button onclick="document.getElementById('musica').play()">
+        ▶ REPRODUCIR
+    </button>
+
+    <button onclick="document.getElementById('musica').pause()">
+        ■ PAUSAR
+    </button>
+</div>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="./imagenes/logo.jpeg" alt="UNBROKEN">
+        <h2>UNBROKEN</h2>
+    </div>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#clan">Clan</a>
+        <a href="#competencias">Competencias</a>
+        <a href="#reglas">Reglas</a>
+        <a href="#miembros">Miembros</a>
+        <a href="#reclutamiento">Reclutamiento</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="inicio" class="inicio">
+        <img src="./imagenes/logo.jpeg" alt="Logo UNBROKEN">
+
+        <p class="etiqueta">FREE FIRE COMPETITIVE TEAM</p>
+        <h1>UNBROKEN</h1>
+        <p>NEVER BROKEN. NEVER DEFEATED.</p>
+
+        <a class="boton" href="#reclutamiento">UNIRME AL CLAN</a>
+    </section>
+
+    <section id="clan" class="seccion">
+        <p class="etiqueta">NUESTRA IDENTIDAD</p>
+        <h2>QUIÉNES SOMOS</h2>
+
+        <p class="descripcion">
+            Somos UNBROKEN, un clan competitivo de Free Fire.
+            Nos representan la disciplina, la estrategia,
+            el respeto y el trabajo en equipo.
+        </p>
+    </section>
+
+    <section id="competencias" class="seccion">
+        <p class="etiqueta">NUESTRO OBJETIVO</p>
+        <h2>COMPETENCIAS</h2>
+
+        <div class="tarjetas">
+            <article class="tarjeta">
+                <h3>CLK</h3>
+                <p>Competimos con estrategia, coordinación y compromiso.</p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>GUERRA DE CLANES</h3>
+                <p>Representamos a UNBROKEN y trabajamos como equipo.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="reglas" class="seccion">
+        <p class="etiqueta">DISCIPLINA Y RESPETO</p>
+        <h2>REGLAMENTO DEL CLAN</h2>
+
+        <div class="tarjetas">
+            <article class="tarjeta">
+                <h3>01. RESPETO</h3>
+                <p>Respetar a todos los integrantes del clan.</p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>02. DISCIPLINA</h3>
+                <p>Mantener una buena conducta durante las partidas.</p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>03. ACTIVIDAD</h3>
+                <p>Participar en las actividades del clan.</p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>04. COMPETITIVIDAD</h3>
+                <p>Dar lo mejor en CLK y Guerra de Clanes.</p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>05. LEALTAD</h3>
+                <p>Representar a UNBROKEN con orgullo.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="miembros" class="seccion">
+        <p class="etiqueta">NUESTRO EQUIPO</p>
+        <h2>MIEMBROS DEL CLAN</h2>
+
+        <div class="tarjetas">
+            <article class="tarjeta">
+                <h3>LÍDER</h3>
+                <p>Dirección del clan.</p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>OFICIALES</h3>
+                <p>Organización y coordinación.</p>
+            </article>
+
+            <article class="tarjeta">
+                <h3>JUGADORES</h3>
+                <p>Integrantes competitivos de UNBROKEN.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="reclutamiento" class="seccion">
+        <p class="etiqueta">FORMA PARTE DEL EQUIPO</p>
+        <h2>RECLUTAMIENTO</h2>
+
+        <p class="descripcion">
+            ¿Tienes lo necesario para formar parte de UNBROKEN?
+            Envía tu solicitud.
+        </p>
+
+        <form id="joinForm">
+            <input type="text" name="nickname"
+                   placeholder="Tu nombre o nickname" required>
+
+            <input type="text" name="playerId"
+                   placeholder="ID de Free Fire" required>
+
+            <button type="submit">ENVIAR SOLICITUD</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <h3>UNBROKEN</h3>
+    <p>NEVER BROKEN. NEVER DEFEATED.</p>
+    <p>© 2026 UNBROKEN - FREE FIRE</p>
+</footer>
+
+<audio id="backgroundMusic" src="assets/musica.mp3" loop></audio>
+<button id="musicButton">♫ MÚSICA</button>
+
+
+</body>
+</html>

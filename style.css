@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Cinzel:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080b12;
+    color: #e8edf5;
+    font-family: 'Cinzel', serif;
+}
+
+/* ENCABEZADO */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 7%;
+    background: #0d1420;
+    border-bottom: 1px solid #26364b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.logo h2 {
+    font-family: 'UnifrakturCook', cursive;
+    color: #4397e8;
+    font-size: 30px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #d6deea;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #459cf0;
+}
+
+/* INICIO */
+
+.inicio {
+    min-height: 85vh;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(145deg, #101c2c, #080b12 65%);
+}
+
+.inicio img {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #294b70;
+    margin-bottom: 25px;
+}
+
+.inicio h1 {
+    font-family: 'UnifrakturCook', cursive;
+    font-size: clamp(55px, 10vw, 95px);
+    color: #eaf3ff;
+    letter-spacing: 3px;
+}
+
+.inicio p {
+    color: #aab9cc;
+    margin: 10px 0;
+}
+
+.etiqueta {
+    color: #459cf0;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.boton {
+    margin-top: 28px;
+    padding: 14px 28px;
+    background: #1769b0;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.boton:hover {
+    background: #2589df;
+}
+
+/* SECCIONES */
+
+.seccion {
+    padding: 85px 8%;
+    text-align: center;
+    border-bottom: 1px solid #1c2a3b;
+}
+
+.seccion h2 {
+    font-family: 'Cinzel', serif;
+    color: #eaf3ff;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.descripcion {
+    max-width: 700px;
+    margin: auto;
+    color: #aeb9c8;
+    line-height: 2;
+}
+
+/* TARJETAS */
+
+.tarjetas {
+    max-width: 1000px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta {
+    background: #111a28;
+    border: 1px solid #293b51;
+    border-radius: 7px;
+    padding: 28px 22px;
+    text-align: left;
+    transition: 0.2s;
+}
+
+.tarjeta:hover {
+    border-color: #459cf0;
+    transform: translateY(-3px);
+}
+
+.tarjeta h3 {
+    color: #459cf0;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.tarjeta p {
+    color: #b7c2d0;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* FORMULARIO */
+
+#joinForm {
+    max-width: 500px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#joinForm input {
+    width: 100%;
+    padding: 15px;
+    background: #111a28;
+    border: 1px solid #34465c;
+    border-radius: 5px;
+    color: white;
+    font-family: 'Cinzel', serif;
+    outline: none;
+}
+
+#joinForm input:focus {
+    border-color: #459cf0;
+}
+
+#joinForm button {
+    padding: 15px;
+    background: #1769b0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Cinzel', serif;
+    font-weight: bold;
+}
+
+#joinForm button:hover {
+    background: #2589df;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    padding: 35px 15px;
+    text-align: center;
+    background: #0d1420;
+    border-top: 1px solid #26364b;
+}
+
+footer h3 {
+    font-family: 'UnifrakturCook', cursive;
+    color: #459cf0;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #8998aa;
+    font-size: 11px;
+    margin: 7px;
+}
+
+
+/* TELÉFONOS */
+
+@media (max-width: 700px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .seccion {
+        padding: 65px 20px;
+    }
+
+    .inicio {
+        min-height: 75vh;
+    }
+}
+/* TIPOGRAFÍA GÓTICA UNBROKEN */
+
+.logo h2,
+.inicio h1 {
+    font-family: 'UnifrakturCook', cursive;
+}
+
+h2, h3, nav a, button {
+    font-family: 'Cinzel', serif;
+}
+
+.inicio h1 {
+    font-size: 75px;
+    letter-spacing: 3px;
+}
+
+body {
+    font-family: 'Cinzel', serif;
+}
+.reproductor {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #0d1420;
+    border: 1px solid #1769b0;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.reproductor h3 {
+    color: #459cf0;
+    font-family: 'Cinzel', serif;
+    margin-bottom: 10px;
+}
+
+.reproductor button {
+    background: #1769b0;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 3px;
+    cursor: pointer;
+    border-radius: 4px;
+}
